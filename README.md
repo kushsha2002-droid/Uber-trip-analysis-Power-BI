@@ -6,15 +6,15 @@ A three-page Power BI case study examining trip demand, booking value, service m
 
 ### Overview Dashboard
 
-![Uber Trip Analysis Overview](screenshots/Screenshot%202026-10-21%20131900.png)
+![Uber Trip Analysis Overview](screenshots/overview-dashboard.png)
 
 ### Time Analysis
 
-![Uber Time Analysis](screenshots/Screenshot%202026-10-21%20132422.png)
+![Uber Time Analysis](screenshots/time-analysis.png)
 
 ### Details Page
 
-![Uber Trip Details](screenshots/Screenshot%202026-10-21%20132437.png)
+![Uber Trip Details](screenshots/trip-details.png)
 
 ## Key Insights
 
