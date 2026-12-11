@@ -1,10 +1,6 @@
 # Uber Trip Analysis — Power BI
 
-Interactive Power BI portfolio project for analyzing Uber trip activity, booking value, trip distance, duration, ride patterns, payment methods, vehicle categories, and pickup/drop-off locations.
-
-## Project Overview
-
-This project presents a multi-page Power BI dashboard designed to explore Uber trip data from an operational and business perspective. The report combines KPI tracking, time-based analysis, location analysis, and detailed ride-level exploration.
+A three-page Power BI case study examining trip demand, booking value, service mix and geographic activity. The report combines operational KPIs, time-based analysis and trip-level detail. Results describe the project dataset and are not company-wide Uber performance figures.
 
 ## Dashboard Preview
 
@@ -92,7 +88,7 @@ The Power BI model uses multiple tables, including:
 - Business intelligence reporting
 - Data visualization
 
-## Business Questions Explored
+## Business questions
 
 - How many Uber trips were booked?
 - What was the total booking value?
@@ -102,7 +98,7 @@ The Power BI model uses multiple tables, including:
 - Which vehicle categories and payment methods were most common?
 - How did daytime and nighttime trip patterns compare?
 
-## Portfolio Highlights
+## Reporting capabilities
 
 - Built a 3-page interactive Power BI report focused on executive overview, time analysis, and detailed trip exploration.
 - Created KPI measures using DAX for booking, revenue, distance, duration, and location-based performance.
